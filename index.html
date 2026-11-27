@@ -1,0 +1,888 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Omeshamisu Anigala">
+
+    <meta name="description" content="Omeshamisu Anigala - Software Engineer, Data Scientist, Applied Machine Learning Engineer and AI Researcher.">
+
+    <title>Omeshamisu Anigala | Software Engineering, Data Science & Applied AI</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #f1f5f9;
+            line-height: 1.7;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: #111827;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .hero {
+            padding: 110px 8%;
+            background: linear-gradient(135deg, #0b1120, #172554);
+        }
+
+        .hero h1 {
+            font-size: clamp(36px, 5vw, 64px);
+            margin: 10px 0;
+        }
+
+        .hero h3 {
+            font-size: 24px;
+            margin: 0 0 15px;
+        }
+
+        .professional-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #38bdf8;
+            max-width: 1000px;
+        }
+
+        .accent {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            max-width: 850px;
+            color: #cbd5e1;
+            font-size: 19px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 12px 24px;
+            margin: 12px 10px 0 0;
+            background: #38bdf8;
+            color: #0b1120;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background: #7dd3fc;
+        }
+
+        .button-outline {
+            background: transparent;
+            border: 1px solid #38bdf8;
+            color: #38bdf8;
+        }
+
+        .button-outline:hover {
+            background: #172033;
+        }
+
+        section {
+            padding: 60px 8%;
+        }
+
+        h2 {
+            font-size: 32px;
+            margin-top: 0;
+        }
+
+        h3 {
+            line-height: 1.4;
+        }
+
+        .section-description {
+            color: #94a3b8;
+            max-width: 850px;
+            margin-bottom: 30px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+            gap: 24px;
+        }
+
+        .card {
+            background: #172033;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 25px;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+
+        .card a {
+            color: #38bdf8;
+            text-decoration: none;
+            display: inline-block;
+            margin-right: 15px;
+            margin-top: 10px;
+        }
+
+        .card a:hover {
+            text-decoration: underline;
+        }
+
+        .card p {
+            color: #cbd5e1;
+        }
+
+        .category {
+            color: #38bdf8;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .experience {
+            border-left: 2px solid #38bdf8;
+            padding: 5px 25px 25px;
+            margin-bottom: 25px;
+        }
+
+        .experience h3 {
+            margin-top: 0;
+            margin-bottom: 5px;
+        }
+
+        .experience p {
+            color: #cbd5e1;
+        }
+
+        .skills span {
+            display: inline-block;
+            padding: 8px 16px;
+            margin: 5px;
+            background: #172033;
+            border: 1px solid #334155;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .skill-group {
+            margin-bottom: 30px;
+        }
+
+        .skill-group h3 {
+            color: #38bdf8;
+        }
+
+        .alternate {
+            background: #111827;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid #334155;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 12px 5px 0;
+            }
+
+            .hero {
+                padding: 70px 6%;
+            }
+
+            section {
+                padding: 40px 6%;
+            }
+
+            .professional-title {
+                font-size: 17px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav aria-label="Main navigation">
+
+        <div class="logo">
+            OA<span class="accent">.</span>
+        </div>
+
+        <div>
+            <a href="#about">About</a>
+            <a href="#expertise">Expertise</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#research">Research</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </nav>
+
+    <header class="hero">
+
+        <span class="category">
+            ENGINEERING | DATA | INTELLIGENT SYSTEMS
+        </span>
+
+        <h1>Omeshamisu Anigala</h1>
+
+        <h3>Ph.D. Computer Science</h3>
+
+        <div class="professional-title">
+            Software Engineer | Data Scientist |
+            Applied Machine Learning Engineer | AI Researcher
+        </div>
+
+        <p>
+            I develop software, analyze complex data and build machine
+            learning systems to solve real-world problems. My work spans
+            enterprise software engineering, predictive analytics,
+            statistical modeling, computer vision, explainable AI
+            and intelligent systems.
+        </p>
+
+        <a class="button" href="#projects">
+            Explore My Projects
+        </a>
+
+        <a class="button button-outline" href="https://github.com/Omesham">
+            GitHub Profile
+        </a>
+
+    </header>
+
+    <main>
+
+        <section id="about">
+
+            <h2>About Me</h2>
+
+            <p>
+                I am a software engineer, data scientist, applied machine
+                learning engineer and researcher with a Ph.D. in Computer
+                Science from South Dakota State University.
+            </p>
+
+            <p>
+                My experience combines enterprise application development,
+                software architecture, data analytics, machine learning
+                and academic research. I work across the technology
+                lifecycle, from understanding business requirements and
+                designing systems to developing, evaluating and deploying
+                practical solutions.
+            </p>
+
+            <p>
+                My research interests include explainable artificial
+                intelligence, anomaly detection, model evaluation,
+                algorithmic bias, computer vision and autonomous systems.
+                I am particularly interested in building reliable,
+                interpretable and responsible intelligent systems.
+            </p>
+
+        </section>
+
+        <section id="expertise" class="alternate">
+
+            <h2>Areas of Expertise</h2>
+
+            <div class="projects">
+
+                <article class="card">
+
+                    <span class="category">01 / ENGINEERING</span>
+
+                    <h3>Software Engineering</h3>
+
+                    <p>
+                        Enterprise application development, backend
+                        engineering, API integration, relational databases,
+                        system architecture, workflow automation and
+                        software maintenance.
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="category">02 / ANALYTICS</span>
+
+                    <h3>Data Science</h3>
+
+                    <p>
+                        Statistical analysis, predictive modeling,
+                        feature engineering, customer analytics,
+                        experimentation, business intelligence
+                        and data visualization.
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="category">03 / INTELLIGENT SYSTEMS</span>
+
+                    <h3>Applied Machine Learning</h3>
+
+                    <p>
+                        Machine learning pipelines, deep learning,
+                        model evaluation, computer vision, anomaly
+                        detection, deployment and MLOps.
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="category">04 / RESEARCH</span>
+
+                    <h3>Artificial Intelligence Research</h3>
+
+                    <p>
+                        Explainable AI, attention mechanisms,
+                        model interpretability, bias diagnostics,
+                        experimental design and responsible AI.
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="category">05 / ROBOTICS</span>
+
+                    <h3>Robotics and Autonomous Systems</h3>
+
+                    <p>
+                        Uncertainty-aware navigation, risk mapping,
+                        environmental perception and intelligent
+                        decision-making in mobile robotic systems.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section id="experience">
+
+            <h2>Professional Experience</h2>
+
+            <article class="experience">
+
+                <h3>Software Engineer</h3>
+
+                <span class="accent">
+                    South Dakota State University
+                </span>
+
+                <p>
+                    Development and maintenance of enterprise software
+                    applications, institutional workflows, database-driven
+                    systems, API integrations and automated data
+                    processing solutions.
+                </p>
+
+                <p>
+                    Technical responsibilities include application design,
+                    backend development, system integration, database
+                    management, security, validation and error handling.
+                </p>
+
+            </article>
+
+            <article class="experience">
+
+                <h3>Doctoral Researcher</h3>
+
+                <span class="accent">
+                    South Dakota State University
+                </span>
+
+                <p>
+                    Research and development of machine learning
+                    methodologies for video anomaly detection,
+                    explainable AI, computer vision, model evaluation
+                    and bias diagnostics.
+                </p>
+
+                <p>
+                    Designed experiments, implemented deep learning
+                    architectures, evaluated model performance and
+                    investigated the interpretability of machine
+                    learning decisions.
+                </p>
+
+            </article>
+
+            <article class="experience">
+
+                <h3>Business Intelligence and Data Analytics</h3>
+
+                <span class="accent">
+                    Chevron Escravos
+                </span>
+
+                <p>
+                    Developed business intelligence reports and analyzed
+                    employee access-control data to identify operational
+                    patterns and support informed business decisions.
+                </p>
+
+            </article>
+
+        </section>
+
+        <section id="projects" class="alternate">
+
+            <h2>Featured Projects</h2>
+
+            <p class="section-description">
+                Selected projects across software engineering,
+                applied machine learning, data science,
+                business intelligence and AI research.
+            </p>
+
+            <div class="projects">
+
+                <article class="card">
+
+                    <span class="category">
+                        DATA SCIENCE | BUSINESS INTELLIGENCE
+                    </span>
+
+                    <h3>Customer Retention and Revenue Risk</h3>
+
+                    <p>
+                        An end-to-end customer analytics project exploring
+                        customer purchasing behavior, churn prediction,
+                        revenue risk and actionable retention insights.
+                    </p>
+
+                    <div class="skills">
+                        <span>Python</span>
+                        <span>Machine Learning</span>
+                        <span>Power BI</span>
+                        <span>Statistical Analysis</span>
+                    </div>
+
+                    <a href="https://github.com/Omesham/customer-retention-revenue-risk">
+                        Source Code &rarr;
+                    </a>
+
+                    <a href="https://github.com/Omesham/customer-retention-revenue-risk/blob/main/reports/customer_retention_dashboard.pbix">
+                        Power BI Dashboard &rarr;
+                    </a>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="category">
+                        APPLIED ML | SOFTWARE ENGINEERING
+                    </span>
+
+                    <h3>Predictive Maintenance</h3>
+
+                    <p>
+                        A machine learning application focused on equipment
+                        monitoring, predictive maintenance and identifying
+                        potential equipment failures.
+                    </p>
+
+                    <div class="skills">
+                        <span>Machine Learning</span>
+                        <span>Predictive Modeling</span>
+                        <span>Web Application</span>
+                        <span>Deployment</span>
+                    </div>
+
+                    <a href="https://maintenance.dranigala.com/">
+                        Live Application &rarr;
+                    </a>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="category">
+                        SOFTWARE ENGINEERING | AUTOMATION
+                    </span>
+
+                    <h3>Enterprise Workflow Management</h3>
+
+                    <p>
+                        Database-driven enterprise applications supporting
+                        institutional processes, multi-stage approval
+                        workflows, business rules and automated
+                        notifications.
+                    </p>
+
+                    <div class="skills">
+                        <span>C#</span>
+                        <span>.NET</span>
+                        <span>SQL Server</span>
+                        <span>ASP.NET</span>
+                        <span>System Design</span>
+                    </div>
+
+                    <p>
+                        Internal enterprise applications.
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="category">
+                        SOFTWARE ENGINEERING | DATA ENGINEERING
+                    </span>
+
+                    <h3>Automated Data Integration</h3>
+
+                    <p>
+                        Automated data extraction, file processing,
+                        validation, SFTP integration, data organization,
+                        logging and scheduled reporting for institutional
+                        data workflows.
+                    </p>
+
+                    <div class="skills">
+                        <span>C#</span>
+                        <span>REST APIs</span>
+                        <span>SFTP</span>
+                        <span>Data Pipelines</span>
+                        <span>Automation</span>
+                    </div>
+
+                    <p>
+                        Internal enterprise solutions.
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="category">
+                        DEEP LEARNING | COMPUTER VISION
+                    </span>
+
+                    <h3>Video Anomaly Detection</h3>
+
+                    <p>
+                        Deep learning research integrating multiple
+                        object tracking information, 3D convolutional
+                        neural networks, attention mechanisms and
+                        explainable AI to investigate abnormal behavior
+                        in video sequences.
+                    </p>
+
+                    <div class="skills">
+                        <span>PyTorch</span>
+                        <span>3D CNN</span>
+                        <span>Object Tracking</span>
+                        <span>CBAM</span>
+                        <span>XAI</span>
+                    </div>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="category">
+                        RESPONSIBLE AI | MODEL EVALUATION
+                    </span>
+
+                    <h3>Explainable AI and Bias Diagnostics</h3>
+
+                    <p>
+                        Research investigating model interpretability,
+                        decision-making behavior, potential sources
+                        of bias and the reliability of machine learning
+                        systems.
+                    </p>
+
+                    <div class="skills">
+                        <span>Explainable AI</span>
+                        <span>Model Evaluation</span>
+                        <span>Bias Analysis</span>
+                        <span>Responsible AI</span>
+                    </div>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="category">
+                        ROBOTICS | ONGOING RESEARCH
+                    </span>
+
+                    <h3>Risk-Aware Robot Navigation</h3>
+
+                    <p>
+                        Exploring uncertainty-aware navigation,
+                        environmental risk mapping and autonomous
+                        decision-making using a physical mobile
+                        robotic platform.
+                    </p>
+
+                    <div class="skills">
+                        <span>Python</span>
+                        <span>Raspberry Pi</span>
+                        <span>Robotics</span>
+                        <span>Risk Modeling</span>
+                        <span>Gazebo</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section id="research">
+
+            <h2>Research and Publications</h2>
+
+            <p class="section-description">
+                My research focuses on understanding, evaluating
+                and improving the reliability of artificial
+                intelligence systems.
+            </p>
+
+            <div class="projects">
+
+                <article class="card">
+
+                    <span class="category">2025 | PUBLICATION</span>
+
+                    <h3>PEARL</h3>
+
+                    <p>ACM SIGAPP Applied Computing Review.</p>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="category">2025 | PUBLICATION</span>
+
+                    <h3>MM-SCORE</h3>
+
+                    <p>ACM Research in Adaptive and Convergent Systems.</p>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="category">RESEARCH</span>
+
+                    <h3>DIVA</h3>
+
+                    <p>Artificial intelligence research.</p>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="category">RESEARCH</span>
+
+                    <h3>Bias Diagnostics</h3>
+
+                    <p>
+                        Investigation of bias and reliability in
+                        machine learning systems.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section id="skills" class="alternate">
+
+            <h2>Technical Skills</h2>
+
+            <div class="skills">
+
+                <div class="skill-group">
+
+                    <h3>Programming Languages</h3>
+
+                    <span>Python</span>
+                    <span>C#</span>
+                    <span>SQL</span>
+                    <span>JavaScript</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+
+                </div>
+
+                <div class="skill-group">
+
+                    <h3>Software Engineering</h3>
+
+                    <span>.NET</span>
+                    <span>ASP.NET</span>
+                    <span>REST APIs</span>
+                    <span>Backend Development</span>
+                    <span>System Architecture</span>
+                    <span>Object-Oriented Programming</span>
+                    <span>Enterprise Applications</span>
+                    <span>Software Testing</span>
+                    <span>Workflow Automation</span>
+                    <span>System Integration</span>
+
+                </div>
+
+                <div class="skill-group">
+
+                    <h3>Data Science and Analytics</h3>
+
+                    <span>Pandas</span>
+                    <span>NumPy</span>
+                    <span>Scikit-learn</span>
+                    <span>Statistical Analysis</span>
+                    <span>Predictive Modeling</span>
+                    <span>Feature Engineering</span>
+                    <span>Exploratory Data Analysis</span>
+                    <span>Experimental Design</span>
+                    <span>Data Visualization</span>
+                    <span>Customer Analytics</span>
+                    <span>Power BI</span>
+                    <span>Jupyter</span>
+
+                </div>
+
+                <div class="skill-group">
+
+                    <h3>Applied Machine Learning and AI</h3>
+
+                    <span>PyTorch</span>
+                    <span>Deep Learning</span>
+                    <span>Computer Vision</span>
+                    <span>YOLO</span>
+                    <span>OpenCV</span>
+                    <span>Object Tracking</span>
+                    <span>Neural Networks</span>
+                    <span>Attention Mechanisms</span>
+                    <span>Anomaly Detection</span>
+                    <span>Explainable AI</span>
+                    <span>Model Evaluation</span>
+                    <span>Model Deployment</span>
+                    <span>Responsible AI</span>
+
+                </div>
+
+                <div class="skill-group">
+
+                    <h3>Databases and Data Engineering</h3>
+
+                    <span>SQL Server</span>
+                    <span>Relational Databases</span>
+                    <span>Database Design</span>
+                    <span>ETL</span>
+                    <span>Data Pipelines</span>
+                    <span>Data Integration</span>
+                    <span>Data Validation</span>
+                    <span>SFTP</span>
+
+                </div>
+
+                <div class="skill-group">
+
+                    <h3>DevOps and MLOps</h3>
+
+                    <span>Git</span>
+                    <span>GitHub</span>
+                    <span>Docker</span>
+                    <span>GitHub Actions</span>
+                    <span>CI/CD</span>
+                    <span>Linux</span>
+                    <span>Automated Testing</span>
+                    <span>Logging and Monitoring</span>
+
+                </div>
+
+                <div class="skill-group">
+
+                    <h3>Robotics and Research Tools</h3>
+
+                    <span>Raspberry Pi</span>
+                    <span>Gazebo</span>
+                    <span>Autonomous Navigation</span>
+                    <span>Risk Modeling</span>
+                    <span>High-Performance Computing</span>
+                    <span>GPU Computing</span>
+                    <span>LaTeX</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="contact">
+
+            <h2>Let's Connect</h2>
+
+            <p>
+                Open to opportunities and collaborations in software
+                engineering, data science, applied machine learning,
+                artificial intelligence research and intelligent systems.
+            </p>
+
+            <a class="button" href="https://github.com/Omesham">
+                GitHub Profile
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        &copy; 2026 Omeshamisu Anigala. All rights reserved.
+    </footer>
+
+</body>
+</html>
